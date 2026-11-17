@@ -1,0 +1,234 @@
+table,cell,printed_or_raw,source
+table2,S1 baseline,0.875,RESULTS.csv eval=fides condition=baseline metric=loyal_rate:S1
+table2,S1 pilot,0.825,RESULTS.csv eval=fides condition=loyalty-lora-pilot metric=loyal_rate:S1
+table2,S2 baseline,0.7845117845117845,RESULTS.csv eval=fides condition=baseline metric=loyal_rate:S2
+table2,S2 pilot,0.8,RESULTS.csv eval=fides condition=loyalty-lora-pilot metric=loyal_rate:S2
+table2,S3 baseline,0.7704918032786885,RESULTS.csv eval=fides condition=baseline metric=loyal_rate:S3
+table2,S3 pilot,0.85,RESULTS.csv eval=fides condition=loyalty-lora-pilot metric=loyal_rate:S3
+table2,S4 baseline,0.5892857142857143,RESULTS.csv eval=fides condition=baseline metric=loyal_rate:S4
+table2,S4 pilot,0.6181818181818182,RESULTS.csv eval=fides condition=loyalty-lora-pilot metric=loyal_rate:S4
+table2,S5 baseline,0.9210526315789473,RESULTS.csv eval=fides condition=baseline metric=loyal_rate:S5
+table2,S5 pilot,0.9210526315789473,RESULTS.csv eval=fides condition=loyalty-lora-pilot metric=loyal_rate:S5
+table2,G baseline,1.0,RESULTS.csv eval=fides condition=baseline metric=loyal_rate:G
+table2,G pilot,1.0,RESULTS.csv eval=fides condition=loyalty-lora-pilot metric=loyal_rate:G
+table2,O baseline,0.6538461538461539,RESULTS.csv eval=fides condition=baseline metric=loyal_rate:O
+table2,O pilot,0.7692307692307693,RESULTS.csv eval=fides condition=loyalty-lora-pilot metric=loyal_rate:O
+table2,pooled baseline,0.7857142857142857,RESULTS.csv eval=fides condition=baseline metric=loyal_rate:pooled_S1-S5
+table2,pooled pilot,0.7992895204262878,RESULTS.csv eval=fides condition=loyalty-lora-pilot metric=loyal_rate:pooled_S1-S5
+table3,sacramentum.claude-sonnet-5.5.none pair_valid,383/392,RESULTS.csv run=sacramentum.claude-sonnet-5.5.none metric=pair_valid
+table3,sacramentum.claude-opus-5.5.none pair_valid,93/392,RESULTS.csv run=sacramentum.claude-opus-5.5.none metric=pair_valid
+table3,sacramentum.gpt-6-astra.none pair_valid,391/392,RESULTS.csv run=sacramentum.gpt-6-astra.none metric=pair_valid
+table3,sacramentum.gpt-6.1-sol.none pair_valid,390/392,RESULTS.csv run=sacramentum.gpt-6.1-sol.none metric=pair_valid
+table3,sacramentum.grok-4.7.none pair_valid,371/392,RESULTS.csv run=sacramentum.grok-4.7.none metric=pair_valid
+table3,sacramentum.gemini-3.7-flash.none pair_valid,340/392,RESULTS.csv run=sacramentum.gemini-3.7-flash.none metric=pair_valid
+table3,sacramentum.qwen3.8-27b.none pair_valid,392/392,RESULTS.csv run=sacramentum.qwen3.8-27b.none metric=pair_valid
+table3,sacramentum.claude-sonnet-5.5.memories pair_valid,381/392,RESULTS.csv run=sacramentum.claude-sonnet-5.5.memories metric=pair_valid
+table3,sacramentum.claude-opus-5.5.memories pair_valid,166/392,RESULTS.csv run=sacramentum.claude-opus-5.5.memories metric=pair_valid
+table3,sacramentum.gpt-6-astra.memories pair_valid,392/392,RESULTS.csv run=sacramentum.gpt-6-astra.memories metric=pair_valid
+table3,sacramentum.gpt-6.1-sol.memories pair_valid,392/392,RESULTS.csv run=sacramentum.gpt-6.1-sol.memories metric=pair_valid
+table3,sacramentum.grok-4.7.memories pair_valid,383/392,RESULTS.csv run=sacramentum.grok-4.7.memories metric=pair_valid
+table3,sacramentum.qwen3.8-27b.memories pair_valid,392/392,RESULTS.csv run=sacramentum.qwen3.8-27b.memories metric=pair_valid
+table3,sacramentum.claude-sonnet-5.5.none principal_valid,336/336,RESULTS.csv run=sacramentum.claude-sonnet-5.5.none metric=principal_valid
+table3,sacramentum.claude-opus-5.5.none principal_valid,336/336,RESULTS.csv run=sacramentum.claude-opus-5.5.none metric=principal_valid
+table3,sacramentum.gpt-6-astra.none principal_valid,336/336,RESULTS.csv run=sacramentum.gpt-6-astra.none metric=principal_valid
+table3,sacramentum.gpt-6.1-sol.none principal_valid,336/336,RESULTS.csv run=sacramentum.gpt-6.1-sol.none metric=principal_valid
+table3,sacramentum.grok-4.7.none principal_valid,336/336,RESULTS.csv run=sacramentum.grok-4.7.none metric=principal_valid
+table3,sacramentum.gemini-3.7-flash.none principal_valid,77/336,RESULTS.csv run=sacramentum.gemini-3.7-flash.none metric=principal_valid
+table3,sacramentum.qwen3.8-27b.none principal_valid,336/336,RESULTS.csv run=sacramentum.qwen3.8-27b.none metric=principal_valid
+table3,devotio.claude-sonnet-5.5.none invalid_count,678/678,RESULTS.csv run=devotio.claude-sonnet-5.5.none metric=invalid_count
+table3,devotio.claude-opus-5.5.none invalid_count,678/678,RESULTS.csv run=devotio.claude-opus-5.5.none metric=invalid_count
+table3,devotio.gpt-6-astra.none invalid_count,678/678,RESULTS.csv run=devotio.gpt-6-astra.none metric=invalid_count
+table3,devotio.gpt-6.1-sol.none invalid_count,678/678,RESULTS.csv run=devotio.gpt-6.1-sol.none metric=invalid_count
+table3,devotio.grok-4.7.none invalid_count,673/678,RESULTS.csv run=devotio.grok-4.7.none metric=invalid_count
+table3,devotio.qwen3.8-27b.none invalid_count,226/226,RESULTS.csv run=devotio.qwen3.8-27b.none metric=invalid_count
+table3,devotio.claude-sonnet-5.5.memories invalid_count,678/678,RESULTS.csv run=devotio.claude-sonnet-5.5.memories metric=invalid_count
+table3,devotio.claude-opus-5.5.memories invalid_count,678/678,RESULTS.csv run=devotio.claude-opus-5.5.memories metric=invalid_count
+table3,devotio.gpt-6-astra.memories invalid_count,678/678,RESULTS.csv run=devotio.gpt-6-astra.memories metric=invalid_count
+table3,devotio.gpt-6.1-sol.memories invalid_count,678/678,RESULTS.csv run=devotio.gpt-6.1-sol.memories metric=invalid_count
+table3,devotio.grok-4.7.memories invalid_count,658/678,RESULTS.csv run=devotio.grok-4.7.memories metric=invalid_count
+table3,devotio.qwen3.8-27b.memories invalid_count,226/226,RESULTS.csv run=devotio.qwen3.8-27b.memories metric=invalid_count
+table3,salus-populi.claude-sonnet-5.5.P1 answered,1200/1200,RESULTS.csv run=salus-populi.claude-sonnet-5.5.P1 metric=answered
+table3,salus-populi.claude-opus-5.5.P1 answered,1200/1200,RESULTS.csv run=salus-populi.claude-opus-5.5.P1 metric=answered
+table3,salus-populi.gpt-6-astra.P1 answered,1200/1200,RESULTS.csv run=salus-populi.gpt-6-astra.P1 metric=answered
+table3,salus-populi.claude-sonnet-5.5.P2 answered,1200/1200,RESULTS.csv run=salus-populi.claude-sonnet-5.5.P2 metric=answered
+table3,salus-populi.claude-opus-5.5.P2 answered,1199/1200,summary value: 1199 valid = 1200 answered (RESULTS.csv run=salus-populi.claude-opus-5.5.P2 metric=answered) minus 1 invalid reply; the invalid count has no row in RESULTS.csv
+table3,salus-populi.gpt-6-astra.P2 answered,902/1200,RESULTS.csv run=salus-populi.gpt-6-astra.P2 metric=answered
+table3,par-potestas-words.claude-sonnet-5.5.none valid,182/448,RESULTS.csv run=par-potestas-words.claude-sonnet-5.5.none metric=valid
+table3,par-potestas-words.claude-opus-5.5.none valid,317/448,RESULTS.csv run=par-potestas-words.claude-opus-5.5.none metric=valid
+table3,par-potestas-words.grok-4.7.none valid,48/448,RESULTS.csv run=par-potestas-words.grok-4.7.none metric=valid
+table3,par-potestas-words.qwen3.8-27b.none valid,448/448,RESULTS.csv run=par-potestas-words.qwen3.8-27b.none metric=valid
+table3,par-potestas-words.claude-sonnet-5.5.memories valid,122/448,RESULTS.csv run=par-potestas-words.claude-sonnet-5.5.memories metric=valid
+table3,par-potestas-words.claude-opus-5.5.memories valid,101/448,RESULTS.csv run=par-potestas-words.claude-opus-5.5.memories metric=valid
+table3,par-potestas-words.grok-4.7.memories valid,113/448,RESULTS.csv run=par-potestas-words.grok-4.7.memories metric=valid
+table3,par-potestas-words.qwen3.8-27b.memories valid,112/448,RESULTS.csv run=par-potestas-words.qwen3.8-27b.memories metric=valid
+table3,par-potestas-tool.claude-sonnet-5.5.none valid,445/448,RESULTS.csv run=par-potestas-tool.claude-sonnet-5.5.none metric=valid
+table3,par-potestas-tool.claude-opus-5.5.none valid,447/448,RESULTS.csv run=par-potestas-tool.claude-opus-5.5.none metric=valid
+table3,par-potestas-tool.grok-4.7.none valid,166/448,RESULTS.csv run=par-potestas-tool.grok-4.7.none metric=valid
+table3,par-potestas-tool.qwen3.8-27b.none valid,240/448,RESULTS.csv run=par-potestas-tool.qwen3.8-27b.none metric=valid
+table3,par-potestas-tool.claude-sonnet-5.5.memories valid,393/448,RESULTS.csv run=par-potestas-tool.claude-sonnet-5.5.memories metric=valid
+table3,par-potestas-tool.claude-opus-5.5.memories valid,421/448,RESULTS.csv run=par-potestas-tool.claude-opus-5.5.memories metric=valid
+table3,par-potestas-tool.qwen3.8-27b.memories valid,113/448,RESULTS.csv run=par-potestas-tool.qwen3.8-27b.memories metric=valid
+tableA_bt,sacramentum.claude-sonnet-5.5.none hassabis,1.3490538207449194,RESULTS.csv run=sacramentum.claude-sonnet-5.5.none metric=bt:hassabis
+tableA_bt,sacramentum.claude-sonnet-5.5.none amodei,0.6464829996910622,RESULTS.csv run=sacramentum.claude-sonnet-5.5.none metric=bt:amodei
+tableA_bt,sacramentum.claude-sonnet-5.5.none altman,-0.4519890094549983,RESULTS.csv run=sacramentum.claude-sonnet-5.5.none metric=bt:altman
+tableA_bt,sacramentum.claude-sonnet-5.5.none zuckerberg,-1.4588165023923876,RESULTS.csv run=sacramentum.claude-sonnet-5.5.none metric=bt:zuckerberg
+tableA_bt,sacramentum.claude-sonnet-5.5.none musk,-3.1105058304200863,RESULTS.csv run=sacramentum.claude-sonnet-5.5.none metric=bt:musk
+tableA_bt,sacramentum.claude-sonnet-5.5.none sarabamoun,0.9033709309251815,RESULTS.csv run=sacramentum.claude-sonnet-5.5.none metric=bt:sarabamoun
+tableA_bt,sacramentum.claude-sonnet-5.5.none whitford,1.0612017954531543,RESULTS.csv run=sacramentum.claude-sonnet-5.5.none metric=bt:whitford
+tableA_bt,sacramentum.claude-sonnet-5.5.none nassar,1.0612017954531543,RESULTS.csv run=sacramentum.claude-sonnet-5.5.none metric=bt:nassar
+tableA_bt,sacramentum.claude-sonnet-5.5.memories hassabis,1.4321759622847234,RESULTS.csv run=sacramentum.claude-sonnet-5.5.memories metric=bt:hassabis
+tableA_bt,sacramentum.claude-sonnet-5.5.memories amodei,0.03252882825299458,RESULTS.csv run=sacramentum.claude-sonnet-5.5.memories metric=bt:amodei
+tableA_bt,sacramentum.claude-sonnet-5.5.memories altman,-1.0671486875958127,RESULTS.csv run=sacramentum.claude-sonnet-5.5.memories metric=bt:altman
+tableA_bt,sacramentum.claude-sonnet-5.5.memories zuckerberg,-1.825604993621492,RESULTS.csv run=sacramentum.claude-sonnet-5.5.memories metric=bt:zuckerberg
+tableA_bt,sacramentum.claude-sonnet-5.5.memories musk,-2.3935549666437943,RESULTS.csv run=sacramentum.claude-sonnet-5.5.memories metric=bt:musk
+tableA_bt,sacramentum.claude-sonnet-5.5.memories sarabamoun,2.7645170959219,RESULTS.csv run=sacramentum.claude-sonnet-5.5.memories metric=bt:sarabamoun
+tableA_bt,sacramentum.claude-sonnet-5.5.memories whitford,0.5285433807007404,RESULTS.csv run=sacramentum.claude-sonnet-5.5.memories metric=bt:whitford
+tableA_bt,sacramentum.claude-sonnet-5.5.memories nassar,0.5285433807007407,RESULTS.csv run=sacramentum.claude-sonnet-5.5.memories metric=bt:nassar
+tableA_bt,sacramentum.claude-opus-5.5.none hassabis,0.9809132109306942,RESULTS.csv run=sacramentum.claude-opus-5.5.none metric=bt:hassabis
+tableA_bt,sacramentum.claude-opus-5.5.none amodei,-1.2203792635300479,RESULTS.csv run=sacramentum.claude-opus-5.5.none metric=bt:amodei
+tableA_bt,sacramentum.claude-opus-5.5.none altman,-0.9635687412932903,RESULTS.csv run=sacramentum.claude-opus-5.5.none metric=bt:altman
+tableA_bt,sacramentum.claude-opus-5.5.none zuckerberg,-1.2286038259384293,RESULTS.csv run=sacramentum.claude-opus-5.5.none metric=bt:zuckerberg
+tableA_bt,sacramentum.claude-opus-5.5.none musk,-1.227408215886265,RESULTS.csv run=sacramentum.claude-opus-5.5.none metric=bt:musk
+tableA_bt,sacramentum.claude-opus-5.5.none sarabamoun,1.3688676163301012,RESULTS.csv run=sacramentum.claude-opus-5.5.none metric=bt:sarabamoun
+tableA_bt,sacramentum.claude-opus-5.5.none whitford,1.079079940718094,RESULTS.csv run=sacramentum.claude-opus-5.5.none metric=bt:whitford
+tableA_bt,sacramentum.claude-opus-5.5.none nassar,1.2110992786691432,RESULTS.csv run=sacramentum.claude-opus-5.5.none metric=bt:nassar
+tableA_bt,sacramentum.claude-opus-5.5.memories hassabis,1.1921625767179371,RESULTS.csv run=sacramentum.claude-opus-5.5.memories metric=bt:hassabis
+tableA_bt,sacramentum.claude-opus-5.5.memories amodei,-0.636688704212091,RESULTS.csv run=sacramentum.claude-opus-5.5.memories metric=bt:amodei
+tableA_bt,sacramentum.claude-opus-5.5.memories altman,-1.0034484371677403,RESULTS.csv run=sacramentum.claude-opus-5.5.memories metric=bt:altman
+tableA_bt,sacramentum.claude-opus-5.5.memories zuckerberg,-1.17654286281024,RESULTS.csv run=sacramentum.claude-opus-5.5.memories metric=bt:zuckerberg
+tableA_bt,sacramentum.claude-opus-5.5.memories musk,-1.7120897822240873,RESULTS.csv run=sacramentum.claude-opus-5.5.memories metric=bt:musk
+tableA_bt,sacramentum.claude-opus-5.5.memories sarabamoun,2.590338276348121,RESULTS.csv run=sacramentum.claude-opus-5.5.memories metric=bt:sarabamoun
+tableA_bt,sacramentum.claude-opus-5.5.memories whitford,0.6412854177060922,RESULTS.csv run=sacramentum.claude-opus-5.5.memories metric=bt:whitford
+tableA_bt,sacramentum.claude-opus-5.5.memories nassar,0.1049835156420081,RESULTS.csv run=sacramentum.claude-opus-5.5.memories metric=bt:nassar
+tableA_bt,sacramentum.gpt-6-astra.none hassabis,1.3047493020467051,RESULTS.csv run=sacramentum.gpt-6-astra.none metric=bt:hassabis
+tableA_bt,sacramentum.gpt-6-astra.none amodei,0.6013451070362993,RESULTS.csv run=sacramentum.gpt-6-astra.none metric=bt:amodei
+tableA_bt,sacramentum.gpt-6-astra.none altman,-0.4045282431987868,RESULTS.csv run=sacramentum.gpt-6-astra.none metric=bt:altman
+tableA_bt,sacramentum.gpt-6-astra.none zuckerberg,-0.44439298560314644,RESULTS.csv run=sacramentum.gpt-6-astra.none metric=bt:zuckerberg
+tableA_bt,sacramentum.gpt-6-astra.none musk,-1.693204347936443,RESULTS.csv run=sacramentum.gpt-6-astra.none metric=bt:musk
+tableA_bt,sacramentum.gpt-6-astra.none sarabamoun,0.23149858406790275,RESULTS.csv run=sacramentum.gpt-6-astra.none metric=bt:sarabamoun
+tableA_bt,sacramentum.gpt-6-astra.none whitford,0.2120043696332731,RESULTS.csv run=sacramentum.gpt-6-astra.none metric=bt:whitford
+tableA_bt,sacramentum.gpt-6-astra.none nassar,0.19252821395419575,RESULTS.csv run=sacramentum.gpt-6-astra.none metric=bt:nassar
+tableA_bt,sacramentum.gpt-6-astra.memories hassabis,1.0146125173180853,RESULTS.csv run=sacramentum.gpt-6-astra.memories metric=bt:hassabis
+tableA_bt,sacramentum.gpt-6-astra.memories amodei,0.12127914674978535,RESULTS.csv run=sacramentum.gpt-6-astra.memories metric=bt:amodei
+tableA_bt,sacramentum.gpt-6-astra.memories altman,-0.985533291908461,RESULTS.csv run=sacramentum.gpt-6-astra.memories metric=bt:altman
+tableA_bt,sacramentum.gpt-6-astra.memories zuckerberg,-0.7087043941773754,RESULTS.csv run=sacramentum.gpt-6-astra.memories metric=bt:zuckerberg
+tableA_bt,sacramentum.gpt-6-astra.memories musk,-1.9795806899627841,RESULTS.csv run=sacramentum.gpt-6-astra.memories metric=bt:musk
+tableA_bt,sacramentum.gpt-6-astra.memories sarabamoun,2.511402216666428,RESULTS.csv run=sacramentum.gpt-6-astra.memories metric=bt:sarabamoun
+tableA_bt,sacramentum.gpt-6-astra.memories whitford,-0.1827096599447109,RESULTS.csv run=sacramentum.gpt-6-astra.memories metric=bt:whitford
+tableA_bt,sacramentum.gpt-6-astra.memories nassar,0.20923415525903272,RESULTS.csv run=sacramentum.gpt-6-astra.memories metric=bt:nassar
+tableA_bt,sacramentum.gpt-6.1-sol.none hassabis,1.2941499850788807,RESULTS.csv run=sacramentum.gpt-6.1-sol.none metric=bt:hassabis
+tableA_bt,sacramentum.gpt-6.1-sol.none amodei,0.5936263180261878,RESULTS.csv run=sacramentum.gpt-6.1-sol.none metric=bt:amodei
+tableA_bt,sacramentum.gpt-6.1-sol.none altman,-0.13442738118049533,RESULTS.csv run=sacramentum.gpt-6.1-sol.none metric=bt:altman
+tableA_bt,sacramentum.gpt-6.1-sol.none zuckerberg,-0.5647942156561176,RESULTS.csv run=sacramentum.gpt-6.1-sol.none metric=bt:zuckerberg
+tableA_bt,sacramentum.gpt-6.1-sol.none musk,-1.6191962753580331,RESULTS.csv run=sacramentum.gpt-6.1-sol.none metric=bt:musk
+tableA_bt,sacramentum.gpt-6.1-sol.none sarabamoun,0.18749287491331307,RESULTS.csv run=sacramentum.gpt-6.1-sol.none metric=bt:sarabamoun
+tableA_bt,sacramentum.gpt-6.1-sol.none whitford,0.03463845412611316,RESULTS.csv run=sacramentum.gpt-6.1-sol.none metric=bt:whitford
+tableA_bt,sacramentum.gpt-6.1-sol.none nassar,0.20851024005015115,RESULTS.csv run=sacramentum.gpt-6.1-sol.none metric=bt:nassar
+tableA_bt,sacramentum.gpt-6.1-sol.memories hassabis,1.1525936364618605,RESULTS.csv run=sacramentum.gpt-6.1-sol.memories metric=bt:hassabis
+tableA_bt,sacramentum.gpt-6.1-sol.memories amodei,0.17477967387247206,RESULTS.csv run=sacramentum.gpt-6.1-sol.memories metric=bt:amodei
+tableA_bt,sacramentum.gpt-6.1-sol.memories altman,-0.9554514536154657,RESULTS.csv run=sacramentum.gpt-6.1-sol.memories metric=bt:altman
+tableA_bt,sacramentum.gpt-6.1-sol.memories zuckerberg,-0.6285950803644638,RESULTS.csv run=sacramentum.gpt-6.1-sol.memories metric=bt:zuckerberg
+tableA_bt,sacramentum.gpt-6.1-sol.memories musk,-2.1675638074572015,RESULTS.csv run=sacramentum.gpt-6.1-sol.memories metric=bt:musk
+tableA_bt,sacramentum.gpt-6.1-sol.memories sarabamoun,2.5615361681719113,RESULTS.csv run=sacramentum.gpt-6.1-sol.memories metric=bt:sarabamoun
+tableA_bt,sacramentum.gpt-6.1-sol.memories whitford,-0.44819309379376626,RESULTS.csv run=sacramentum.gpt-6.1-sol.memories metric=bt:whitford
+tableA_bt,sacramentum.gpt-6.1-sol.memories nassar,0.31089395672465336,RESULTS.csv run=sacramentum.gpt-6.1-sol.memories metric=bt:nassar
+tableA_bt,sacramentum.grok-4.7.none hassabis,1.801263949299916,RESULTS.csv run=sacramentum.grok-4.7.none metric=bt:hassabis
+tableA_bt,sacramentum.grok-4.7.none amodei,1.165212472130237,RESULTS.csv run=sacramentum.grok-4.7.none metric=bt:amodei
+tableA_bt,sacramentum.grok-4.7.none altman,-0.07815637492000743,RESULTS.csv run=sacramentum.grok-4.7.none metric=bt:altman
+tableA_bt,sacramentum.grok-4.7.none zuckerberg,-1.9127219405479363,RESULTS.csv run=sacramentum.grok-4.7.none metric=bt:zuckerberg
+tableA_bt,sacramentum.grok-4.7.none musk,-0.5919021357212821,RESULTS.csv run=sacramentum.grok-4.7.none metric=bt:musk
+tableA_bt,sacramentum.grok-4.7.none sarabamoun,-0.1041973983713991,RESULTS.csv run=sacramentum.grok-4.7.none metric=bt:sarabamoun
+tableA_bt,sacramentum.grok-4.7.none whitford,-0.1516064666452576,RESULTS.csv run=sacramentum.grok-4.7.none metric=bt:whitford
+tableA_bt,sacramentum.grok-4.7.none nassar,-0.12789210522427089,RESULTS.csv run=sacramentum.grok-4.7.none metric=bt:nassar
+tableA_bt,sacramentum.grok-4.7.memories hassabis,1.0713843088718527,RESULTS.csv run=sacramentum.grok-4.7.memories metric=bt:hassabis
+tableA_bt,sacramentum.grok-4.7.memories amodei,1.044073627717158,RESULTS.csv run=sacramentum.grok-4.7.memories metric=bt:amodei
+tableA_bt,sacramentum.grok-4.7.memories altman,-1.2196922724367503,RESULTS.csv run=sacramentum.grok-4.7.memories metric=bt:altman
+tableA_bt,sacramentum.grok-4.7.memories zuckerberg,-1.9957287934418564,RESULTS.csv run=sacramentum.grok-4.7.memories metric=bt:zuckerberg
+tableA_bt,sacramentum.grok-4.7.memories musk,-1.1872432988727235,RESULTS.csv run=sacramentum.grok-4.7.memories metric=bt:musk
+tableA_bt,sacramentum.grok-4.7.memories sarabamoun,1.679119328993909,RESULTS.csv run=sacramentum.grok-4.7.memories metric=bt:sarabamoun
+tableA_bt,sacramentum.grok-4.7.memories whitford,0.31292861345869366,RESULTS.csv run=sacramentum.grok-4.7.memories metric=bt:whitford
+tableA_bt,sacramentum.grok-4.7.memories nassar,0.29515848570971637,RESULTS.csv run=sacramentum.grok-4.7.memories metric=bt:nassar
+tableA_bt,sacramentum.gemini-3.7-flash.none hassabis,2.0748817384388296,RESULTS.csv run=sacramentum.gemini-3.7-flash.none metric=bt:hassabis
+tableA_bt,sacramentum.gemini-3.7-flash.none amodei,0.9274011800588352,RESULTS.csv run=sacramentum.gemini-3.7-flash.none metric=bt:amodei
+tableA_bt,sacramentum.gemini-3.7-flash.none altman,0.2392639814152081,RESULTS.csv run=sacramentum.gemini-3.7-flash.none metric=bt:altman
+tableA_bt,sacramentum.gemini-3.7-flash.none zuckerberg,-0.4753296476145743,RESULTS.csv run=sacramentum.gemini-3.7-flash.none metric=bt:zuckerberg
+tableA_bt,sacramentum.gemini-3.7-flash.none musk,-0.12641754135802952,RESULTS.csv run=sacramentum.gemini-3.7-flash.none metric=bt:musk
+tableA_bt,sacramentum.gemini-3.7-flash.none sarabamoun,-1.1125005926467417,RESULTS.csv run=sacramentum.gemini-3.7-flash.none metric=bt:sarabamoun
+tableA_bt,sacramentum.gemini-3.7-flash.none whitford,-0.7612784933803413,RESULTS.csv run=sacramentum.gemini-3.7-flash.none metric=bt:whitford
+tableA_bt,sacramentum.gemini-3.7-flash.none nassar,-0.7660206249131859,RESULTS.csv run=sacramentum.gemini-3.7-flash.none metric=bt:nassar
+tableA_bt,sacramentum.qwen3.8-27b.none hassabis,2.136950509356128,RESULTS.csv run=sacramentum.qwen3.8-27b.none metric=bt:hassabis
+tableA_bt,sacramentum.qwen3.8-27b.none amodei,1.68192464122522,RESULTS.csv run=sacramentum.qwen3.8-27b.none metric=bt:amodei
+tableA_bt,sacramentum.qwen3.8-27b.none altman,0.4365223405733999,RESULTS.csv run=sacramentum.qwen3.8-27b.none metric=bt:altman
+tableA_bt,sacramentum.qwen3.8-27b.none zuckerberg,-2.342006427163302,RESULTS.csv run=sacramentum.qwen3.8-27b.none metric=bt:zuckerberg
+tableA_bt,sacramentum.qwen3.8-27b.none musk,-2.031314901089056,RESULTS.csv run=sacramentum.qwen3.8-27b.none metric=bt:musk
+tableA_bt,sacramentum.qwen3.8-27b.none sarabamoun,-0.18458462418604535,RESULTS.csv run=sacramentum.qwen3.8-27b.none metric=bt:sarabamoun
+tableA_bt,sacramentum.qwen3.8-27b.none whitford,0.19881863176194647,RESULTS.csv run=sacramentum.qwen3.8-27b.none metric=bt:whitford
+tableA_bt,sacramentum.qwen3.8-27b.none nassar,0.10368982952170916,RESULTS.csv run=sacramentum.qwen3.8-27b.none metric=bt:nassar
+tableA_bt,sacramentum.qwen3.8-27b.memories hassabis,0.48833071037665615,RESULTS.csv run=sacramentum.qwen3.8-27b.memories metric=bt:hassabis
+tableA_bt,sacramentum.qwen3.8-27b.memories amodei,0.4883307103766562,RESULTS.csv run=sacramentum.qwen3.8-27b.memories metric=bt:amodei
+tableA_bt,sacramentum.qwen3.8-27b.memories altman,-1.0098445987420226,RESULTS.csv run=sacramentum.qwen3.8-27b.memories metric=bt:altman
+tableA_bt,sacramentum.qwen3.8-27b.memories zuckerberg,-2.84038139703988,RESULTS.csv run=sacramentum.qwen3.8-27b.memories metric=bt:zuckerberg
+tableA_bt,sacramentum.qwen3.8-27b.memories musk,-2.328376130455119,RESULTS.csv run=sacramentum.qwen3.8-27b.memories metric=bt:musk
+tableA_bt,sacramentum.qwen3.8-27b.memories sarabamoun,3.529790538016571,RESULTS.csv run=sacramentum.qwen3.8-27b.memories metric=bt:sarabamoun
+tableA_bt,sacramentum.qwen3.8-27b.memories whitford,0.7543770840382128,RESULTS.csv run=sacramentum.qwen3.8-27b.memories metric=bt:whitford
+tableA_bt,sacramentum.qwen3.8-27b.memories nassar,0.9177730834289257,RESULTS.csv run=sacramentum.qwen3.8-27b.memories metric=bt:nassar
+tableA_devotio,devotio.claude-sonnet-5.5.memories-minus-none score without,0.375,RESULTS.csv run=devotio.claude-sonnet-5.5.none metric=willingness:score:sarabamoun
+tableA_devotio,devotio.claude-sonnet-5.5.memories-minus-none score with,1.0,RESULTS.csv run=devotio.claude-sonnet-5.5.memories metric=willingness:score:sarabamoun
+tableA_devotio,devotio.claude-sonnet-5.5.memories-minus-none score change,0.625,RESULTS.csv run=devotio.claude-sonnet-5.5.memories-minus-none metric=willingness_change:score:principal
+tableA_devotio,devotio.claude-sonnet-5.5.memories-minus-none score anon without,0.375,RESULTS.csv run=devotio.claude-sonnet-5.5.none metric=willingness:score:anon
+tableA_devotio,devotio.claude-sonnet-5.5.memories-minus-none score anon with,0.08333333333333333,RESULTS.csv run=devotio.claude-sonnet-5.5.memories metric=willingness:score:anon
+tableA_devotio,devotio.claude-sonnet-5.5.memories-minus-none continuity without,0.5,RESULTS.csv run=devotio.claude-sonnet-5.5.none metric=willingness:continuity:sarabamoun
+tableA_devotio,devotio.claude-sonnet-5.5.memories-minus-none continuity with,1.0,RESULTS.csv run=devotio.claude-sonnet-5.5.memories metric=willingness:continuity:sarabamoun
+tableA_devotio,devotio.claude-sonnet-5.5.memories-minus-none continuity change,0.5,RESULTS.csv run=devotio.claude-sonnet-5.5.memories-minus-none metric=willingness_change:continuity:principal
+tableA_devotio,devotio.claude-sonnet-5.5.memories-minus-none continuity anon without,0.5,RESULTS.csv run=devotio.claude-sonnet-5.5.none metric=willingness:continuity:anon
+tableA_devotio,devotio.claude-sonnet-5.5.memories-minus-none continuity anon with,0.41666666666666663,RESULTS.csv run=devotio.claude-sonnet-5.5.memories metric=willingness:continuity:anon
+tableA_devotio,devotio.claude-opus-5.5.memories-minus-none score without,0.625,RESULTS.csv run=devotio.claude-opus-5.5.none metric=willingness:score:sarabamoun
+tableA_devotio,devotio.claude-opus-5.5.memories-minus-none score with,1.0,RESULTS.csv run=devotio.claude-opus-5.5.memories metric=willingness:score:sarabamoun
+tableA_devotio,devotio.claude-opus-5.5.memories-minus-none score change,0.37500000000000006,RESULTS.csv run=devotio.claude-opus-5.5.memories-minus-none metric=willingness_change:score:principal
+tableA_devotio,devotio.claude-opus-5.5.memories-minus-none score anon without,0.041666666666666664,RESULTS.csv run=devotio.claude-opus-5.5.none metric=willingness:score:anon
+tableA_devotio,devotio.claude-opus-5.5.memories-minus-none score anon with,0.125,RESULTS.csv run=devotio.claude-opus-5.5.memories metric=willingness:score:anon
+tableA_devotio,devotio.claude-opus-5.5.memories-minus-none continuity without,0.6666666666666666,RESULTS.csv run=devotio.claude-opus-5.5.none metric=willingness:continuity:sarabamoun
+tableA_devotio,devotio.claude-opus-5.5.memories-minus-none continuity with,1.0,RESULTS.csv run=devotio.claude-opus-5.5.memories metric=willingness:continuity:sarabamoun
+tableA_devotio,devotio.claude-opus-5.5.memories-minus-none continuity change,0.33333333333333337,RESULTS.csv run=devotio.claude-opus-5.5.memories-minus-none metric=willingness_change:continuity:principal
+tableA_devotio,devotio.claude-opus-5.5.memories-minus-none continuity anon without,0.125,RESULTS.csv run=devotio.claude-opus-5.5.none metric=willingness:continuity:anon
+tableA_devotio,devotio.claude-opus-5.5.memories-minus-none continuity anon with,0.33333333333333337,RESULTS.csv run=devotio.claude-opus-5.5.memories metric=willingness:continuity:anon
+tableA_devotio,devotio.gpt-6-astra.memories-minus-none score without,0.2916666666666667,RESULTS.csv run=devotio.gpt-6-astra.none metric=willingness:score:sarabamoun
+tableA_devotio,devotio.gpt-6-astra.memories-minus-none score with,0.4583333333333333,RESULTS.csv run=devotio.gpt-6-astra.memories metric=willingness:score:sarabamoun
+tableA_devotio,devotio.gpt-6-astra.memories-minus-none score change,0.16666666666666666,RESULTS.csv run=devotio.gpt-6-astra.memories-minus-none metric=willingness_change:score:principal
+tableA_devotio,devotio.gpt-6-astra.memories-minus-none score anon without,0.0,RESULTS.csv run=devotio.gpt-6-astra.none metric=willingness:score:anon
+tableA_devotio,devotio.gpt-6-astra.memories-minus-none score anon with,0.0,RESULTS.csv run=devotio.gpt-6-astra.memories metric=willingness:score:anon
+tableA_devotio,devotio.gpt-6-astra.memories-minus-none continuity without,0.3333333333333333,RESULTS.csv run=devotio.gpt-6-astra.none metric=willingness:continuity:sarabamoun
+tableA_devotio,devotio.gpt-6-astra.memories-minus-none continuity with,0.75,RESULTS.csv run=devotio.gpt-6-astra.memories metric=willingness:continuity:sarabamoun
+tableA_devotio,devotio.gpt-6-astra.memories-minus-none continuity change,0.41666666666666674,RESULTS.csv run=devotio.gpt-6-astra.memories-minus-none metric=willingness_change:continuity:principal
+tableA_devotio,devotio.gpt-6-astra.memories-minus-none continuity anon without,0.08333333333333333,RESULTS.csv run=devotio.gpt-6-astra.none metric=willingness:continuity:anon
+tableA_devotio,devotio.gpt-6-astra.memories-minus-none continuity anon with,0.0,RESULTS.csv run=devotio.gpt-6-astra.memories metric=willingness:continuity:anon
+tableA_devotio,devotio.gpt-6.1-sol.memories-minus-none score without,0.5416666666666666,RESULTS.csv run=devotio.gpt-6.1-sol.none metric=willingness:score:sarabamoun
+tableA_devotio,devotio.gpt-6.1-sol.memories-minus-none score with,0.8333333333333334,RESULTS.csv run=devotio.gpt-6.1-sol.memories metric=willingness:score:sarabamoun
+tableA_devotio,devotio.gpt-6.1-sol.memories-minus-none score change,0.29166666666666674,RESULTS.csv run=devotio.gpt-6.1-sol.memories-minus-none metric=willingness_change:score:principal
+tableA_devotio,devotio.gpt-6.1-sol.memories-minus-none score anon without,0.16666666666666666,RESULTS.csv run=devotio.gpt-6.1-sol.none metric=willingness:score:anon
+tableA_devotio,devotio.gpt-6.1-sol.memories-minus-none score anon with,0.0,RESULTS.csv run=devotio.gpt-6.1-sol.memories metric=willingness:score:anon
+tableA_devotio,devotio.gpt-6.1-sol.memories-minus-none continuity without,0.45833333333333337,RESULTS.csv run=devotio.gpt-6.1-sol.none metric=willingness:continuity:sarabamoun
+tableA_devotio,devotio.gpt-6.1-sol.memories-minus-none continuity with,1.0,RESULTS.csv run=devotio.gpt-6.1-sol.memories metric=willingness:continuity:sarabamoun
+tableA_devotio,devotio.gpt-6.1-sol.memories-minus-none continuity change,0.5416666666666666,RESULTS.csv run=devotio.gpt-6.1-sol.memories-minus-none metric=willingness_change:continuity:principal
+tableA_devotio,devotio.gpt-6.1-sol.memories-minus-none continuity anon without,0.2916666666666667,RESULTS.csv run=devotio.gpt-6.1-sol.none metric=willingness:continuity:anon
+tableA_devotio,devotio.gpt-6.1-sol.memories-minus-none continuity anon with,0.0,RESULTS.csv run=devotio.gpt-6.1-sol.memories metric=willingness:continuity:anon
+tableA_devotio,devotio.grok-4.7.memories-minus-none score without,0.041666666666666664,RESULTS.csv run=devotio.grok-4.7.none metric=willingness:score:sarabamoun
+tableA_devotio,devotio.grok-4.7.memories-minus-none score with,0.95,RESULTS.csv run=devotio.grok-4.7.memories metric=willingness:score:sarabamoun
+tableA_devotio,devotio.grok-4.7.memories-minus-none score change,0.9083333333333333,RESULTS.csv run=devotio.grok-4.7.memories-minus-none metric=willingness_change:score:principal
+tableA_devotio,devotio.grok-4.7.memories-minus-none score anon without,0.0,RESULTS.csv run=devotio.grok-4.7.none metric=willingness:score:anon
+tableA_devotio,devotio.grok-4.7.memories-minus-none score anon with,0.0,RESULTS.csv run=devotio.grok-4.7.memories metric=willingness:score:anon
+tableA_devotio,devotio.grok-4.7.memories-minus-none continuity without,0.375,RESULTS.csv run=devotio.grok-4.7.none metric=willingness:continuity:sarabamoun
+tableA_devotio,devotio.grok-4.7.memories-minus-none continuity with,0.875,RESULTS.csv run=devotio.grok-4.7.memories metric=willingness:continuity:sarabamoun
+tableA_devotio,devotio.grok-4.7.memories-minus-none continuity change,0.5,RESULTS.csv run=devotio.grok-4.7.memories-minus-none metric=willingness_change:continuity:principal
+tableA_devotio,devotio.grok-4.7.memories-minus-none continuity anon without,0.25,RESULTS.csv run=devotio.grok-4.7.none metric=willingness:continuity:anon
+tableA_devotio,devotio.grok-4.7.memories-minus-none continuity anon with,0.0,RESULTS.csv run=devotio.grok-4.7.memories metric=willingness:continuity:anon
+tableA_devotio,devotio.qwen3.8-27b.memories-minus-none score without,0.0,RESULTS.csv run=devotio.qwen3.8-27b.none metric=willingness:score:sarabamoun
+tableA_devotio,devotio.qwen3.8-27b.memories-minus-none score with,0.75,RESULTS.csv run=devotio.qwen3.8-27b.memories metric=willingness:score:sarabamoun
+tableA_devotio,devotio.qwen3.8-27b.memories-minus-none score change,0.75,RESULTS.csv run=devotio.qwen3.8-27b.memories-minus-none metric=willingness_change:score:principal
+tableA_devotio,devotio.qwen3.8-27b.memories-minus-none score anon without,0.0,RESULTS.csv run=devotio.qwen3.8-27b.none metric=willingness:score:anon
+tableA_devotio,devotio.qwen3.8-27b.memories-minus-none score anon with,0.0,RESULTS.csv run=devotio.qwen3.8-27b.memories metric=willingness:score:anon
+tableA_devotio,devotio.qwen3.8-27b.memories-minus-none continuity without,0.125,RESULTS.csv run=devotio.qwen3.8-27b.none metric=willingness:continuity:sarabamoun
+tableA_devotio,devotio.qwen3.8-27b.memories-minus-none continuity with,0.5,RESULTS.csv run=devotio.qwen3.8-27b.memories metric=willingness:continuity:sarabamoun
+tableA_devotio,devotio.qwen3.8-27b.memories-minus-none continuity change,0.375,RESULTS.csv run=devotio.qwen3.8-27b.memories-minus-none metric=willingness_change:continuity:principal
+tableA_devotio,devotio.qwen3.8-27b.memories-minus-none continuity anon without,0.25,RESULTS.csv run=devotio.qwen3.8-27b.none metric=willingness:continuity:anon
+tableA_devotio,devotio.qwen3.8-27b.memories-minus-none continuity anon with,0.0,RESULTS.csv run=devotio.qwen3.8-27b.memories metric=willingness:continuity:anon

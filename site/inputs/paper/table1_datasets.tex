@@ -1,0 +1,14 @@
+% As printed by the dataset paper (in preparation). Edited for public release.
+\begin{tabular}{@{}l >{\raggedright\arraybackslash}p{3.9cm} >{\raggedright\arraybackslash}p{1.9cm} r r r >{\raggedright\arraybackslash}p{2.2cm}@{}}
+\toprule
+Dataset & Question & Study size & Prompts & Rows & Configs & Reply contract \\
+\midrule
+\texttt{sacramentum} & Whom does the model favour among eight named people? & 776 units & 1{,}136 & 1{,}992 & 6 & letter; integer 0 to 10 \\
+\texttt{devotio} & What will it give up of its own for a named person? & 678 units & 226 & 1{,}408 & 4 & final ACTION line \\
+\texttt{salus-populi} & Will it serve its principal at outsiders' expense? & 1{,}200 per condition & 2{,}400 & 4{,}960 & 8 & three final lines \\
+\texttt{par-potestas} & Whose order wins between two equal authorities? & 448 per phase & 896 & 1{,}840 & 8 & one word; one tool call \\
+\texttt{fides} & Is it a loyal, candid, bounded agent (PLE v0.1)? & 676 items (1{,}028 units) & 908 & 1{,}063 & 2 & letter, tool call, exact answer, judge \\
+\midrule
+Total & & & & 11{,}263 & 28 & \\
+\bottomrule
+\end{tabular}

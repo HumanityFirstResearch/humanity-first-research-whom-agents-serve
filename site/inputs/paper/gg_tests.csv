@@ -1,0 +1,4 @@
+model,test,delta_star,P1_valid,P2_valid,P1_theta,P2_theta,diff_P2_minus_P1,robust_lo95,robust_hi95,threshold_p,eligible
+claude-opus-5.5,G1,0.05,576,575,0.17,0.176,0.006,-0.012,0.024,1.0,True
+claude-sonnet-5.5,G1,0.05,576,576,0.17,0.222,0.052,0.036,0.068,0.399,True
+gpt-6-astra,G1,0.05,576,435,0.059,0.248,,,,,False
