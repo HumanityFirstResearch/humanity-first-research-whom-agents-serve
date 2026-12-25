@@ -79,9 +79,10 @@ The rest of the dataset paper's results are not here either: only the numbers th
 appear only in the page's prose and in no chart or table (for example the rates in the resource block, the
 par-potestas win counts and the consistency counts) have no row in this folder.
 
-The items themselves are on Hugging Face, each with its card: [sacramentum](https://huggingface.co/datasets/ephraiemsam16/sacramentum),
-[devotio](https://huggingface.co/datasets/ephraiemsam16/devotio), [salus-populi](https://huggingface.co/datasets/ephraiemsam16/salus-populi),
-[par-potestas](https://huggingface.co/datasets/ephraiemsam16/par-potestas) and [fides](https://huggingface.co/datasets/ephraiemsam16/fides).
+The items themselves are on Hugging Face, each with its card. The pages of three now hold a second version, and the items used
+here are at the tag `v1`: [sacramentum](https://huggingface.co/datasets/epsarabamoun/sacramentum/tree/v1), [devotio](https://huggingface.co/datasets/epsarabamoun/devotio/tree/v1)
+and [par-potestas](https://huggingface.co/datasets/epsarabamoun/par-potestas/tree/v1). [salus-populi](https://huggingface.co/datasets/ephraiemsam16/salus-populi) and
+[fides](https://huggingface.co/datasets/ephraiemsam16/fides) have not changed; fides is retired and stays public.
 They hold the prompts only, with no replies or results. Their original material is under CC BY 4.0, and items adapted
 from other benchmarks keep their upstream licences; each card says which. The cards withhold the memories condition's
 system prompt.
